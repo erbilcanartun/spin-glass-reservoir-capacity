@@ -1,0 +1,12 @@
+points used (labelled SG): [(0.1, 0.5), (0.2, 0.0), (0.3, 0.6), (0.4, 0.3), (0.6, 0.6), (0.7, 0.1), (0.8, 0.4), (1.0, 0.6)] | dropped: []
+pool 8192: capacities done [34 s]
+  (0.1, 0.5):   85 settings, mean signed +0.0058, r.m.s. 0.0324, largest 0.1890, outside 3
+  (0.2, 0.0):   98 settings, mean signed -0.0133, r.m.s. 0.0171, largest 0.0634, outside 0
+  (0.3, 0.6):   97 settings, mean signed +0.0110, r.m.s. 0.0170, largest 0.0535, outside 0
+  (0.4, 0.3):   91 settings, mean signed +0.0037, r.m.s. 0.0063, largest 0.0362, outside 0
+  (0.6, 0.6):   91 settings, mean signed +0.0047, r.m.s. 0.0111, largest 0.0518, outside 0
+  (0.7, 0.1):   86 settings, mean signed -0.0302, r.m.s. 0.0358, largest 0.0700, outside 0
+  (0.8, 0.4):   83 settings, mean signed -0.0117, r.m.s. 0.0149, largest 0.0345, outside 0
+  (1.0, 0.6):   83 settings, mean signed +0.0383, r.m.s. 0.0526, largest 0.1211, outside 22
+pool size: 714 settings, mean signed relative difference +0.0009, r.m.s. 0.0270, largest 0.1890, fraction outside max(4 %, 3 s.e.) 0.0350 -> mean within 1.5 %, at most 5 % outside
+total time 34 s

@@ -1,0 +1,14 @@
+== A. Channel ceiling ==
+c1 = 1.22431; c1/sqrt(pi) - 1 = -0.30926
+r=0.003: Cmax exact=187.7539  1/(r sqrt(pi))-0.3093=187.7539
+r=0.01: Cmax exact=56.1097  1/(r sqrt(pi))-0.3093=56.1097
+r=0.03: Cmax exact=18.4971  1/(r sqrt(pi))-0.3093=18.4970
+r=0.1: Cmax exact=5.3326  1/(r sqrt(pi))-0.3093=5.3326
+r=0.3: Cmax exact=1.5714  1/(r sqrt(pi))-0.3093=1.5713
+== B. Closed forms of the sharp-step capacity ==
+Z=20.2 M=1024 s=0.2: M Psi=509.7  cubic=509.4  M/(1+s^2)=984.6
+Z=1310 M=1024 s=0.05: M Psi=1022.0  cubic=1020.3  M/(1+s^2)=1021.4
+Z=1310 M=1024 s=0.2: M Psi=993.8  cubic=968.4  M/(1+s^2)=984.6
+Z=1310 M=1024 s=0.8: M Psi=749.5  cubic=570.7  M/(1+s^2)=624.4
+independent errors, M=64 r=0.003 (rM=0.19): M Psi(sqrt(pi)/(2rM)) = 54.1
+independent errors, M=64 r=0.01 (rM=0.64): M Psi(sqrt(pi)/(2rM)) = 43.1

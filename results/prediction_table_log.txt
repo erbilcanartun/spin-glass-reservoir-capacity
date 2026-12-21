@@ -1,0 +1,8 @@
+T0.3 491 settings, 6 pools/window
+RMS (%), pools of capacity_comparison: [0.79955845 0.63413494 1.11253284 3.26633913]
+RMS (%), six pools per window: [0.79955845 0.63413494 1.11253284 3.26633913]
+outside max(6 %, 2 s.e., 0.5) with six-pool means and s.e.: [ 0  0  0 27]
+T0.5 507 settings, 6 pools/window
+RMS (%), pools of capacity_comparison: [0.91815667 0.73034505 1.32945861 2.56103941]
+RMS (%), six pools per window: [0.87184659 0.57608099 1.12609649 2.43370203]
+outside max(6 %, 2 s.e., 0.5) with six-pool means and s.e.: [ 0  0  0 19]

@@ -1,0 +1,104 @@
+
+================ T0.3: 389 settings of the extrapolation comparison (n >= 15) ================
+--- closed forms with the extrapolated crossing rate ---
+cubic form, crossing rate alone: 389 settings; outside the band 131; r.m.s. 28.44 %; mean signed (measured - predicted) -11.65 %; largest 259.2 % -> not all inside the band or r.m.s. > 4 %
+M Psi(u) cut at the ceiling, crossing rate alone: 389 settings; outside the band 184; r.m.s. 28.78 %; mean signed (measured - predicted) -13.38 %; largest 259.2 % -> not all inside the band or r.m.s. > 4 %
+--- other predictions on the same settings ---
+slope-resolved extrapolation, published exponents: 389 settings; outside the band 0; r.m.s. 0.99 %; mean signed (measured - predicted) -0.53 %; largest 4.7 %
+slope-resolved, same-generation statistics: 389 settings; outside the band 0; r.m.s. 0.59 %; mean signed (measured - predicted) +0.10 %; largest 4.0 %
+cubic form, same-generation Z_eff: 389 settings; outside the band 128; r.m.s. 28.11 %; mean signed (measured - predicted) -11.19 %; largest 258.1 %
+M Psi(u) cut, same-generation Z_eff: 389 settings; outside the band 172; r.m.s. 28.42 %; mean signed (measured - predicted) -12.89 %; largest 258.1 %
+cubic form with theta = 0.205: 389 settings; outside the band 190; r.m.s. 30.19 %; mean signed (measured - predicted) -14.43 %; largest 263.4 %; all inside the band with r.m.s. <= 4 %: no
+cubic form with theta = 0.305: 389 settings; outside the band 121; r.m.s. 27.17 %; mean signed (measured - predicted) -8.81 %; largest 255.1 %; all inside the band with r.m.s. <= 4 %: no
+--- subset: below 80 % of the ceiling (196 settings) ---
+  cubic form, extrapolated Z_eff: 196 settings; outside the band 126; r.m.s. 40.02 %; mean signed (measured - predicted) -22.27 %; largest 259.2 %
+  M Psi(u) cut, extrapolated Z_eff: 196 settings; outside the band 158; r.m.s. 40.26 %; mean signed (measured - predicted) -23.80 %; largest 259.2 %
+  slope-resolved extrapolation: 196 settings; outside the band 0; r.m.s. 1.35 %; mean signed (measured - predicted) -0.87 %; largest 4.7 %
+  slope-resolved same-generation: 196 settings; outside the band 0; r.m.s. 0.80 %; mean signed (measured - predicted) +0.13 %; largest 4.0 %
+  cubic form, same-generation Z_eff: 196 settings; outside the band 123; r.m.s. 39.57 %; mean signed (measured - predicted) -21.49 %; largest 258.1 %
+--- subset: at or above 80 % of the ceiling (193 settings) ---
+  cubic form, extrapolated Z_eff: 193 settings; outside the band 5; r.m.s. 1.91 %; mean signed (measured - predicted) -0.87 %; largest 10.0 %
+  M Psi(u) cut, extrapolated Z_eff: 193 settings; outside the band 26; r.m.s. 4.77 %; mean signed (measured - predicted) -2.80 %; largest 19.5 %
+  slope-resolved extrapolation: 193 settings; outside the band 0; r.m.s. 0.38 %; mean signed (measured - predicted) -0.19 %; largest 1.6 %
+  slope-resolved same-generation: 193 settings; outside the band 0; r.m.s. 0.20 %; mean signed (measured - predicted) +0.07 %; largest 1.3 %
+  cubic form, same-generation Z_eff: 193 settings; outside the band 5; r.m.s. 1.82 %; mean signed (measured - predicted) -0.72 %; largest 9.8 %
+--- subset: Z_eff >= 10 and sharpness ratio <= 0.05 (205 settings) ---
+  cubic form, extrapolated Z_eff: 205 settings; outside the band 1; r.m.s. 1.51 %; mean signed (measured - predicted) -0.85 %; largest 6.3 %
+  M Psi(u) cut, extrapolated Z_eff: 205 settings; outside the band 48; r.m.s. 5.84 %; mean signed (measured - predicted) -3.88 %; largest 19.5 %
+  slope-resolved extrapolation: 205 settings; outside the band 0; r.m.s. 0.91 %; mean signed (measured - predicted) -0.58 %; largest 2.8 %
+  slope-resolved same-generation: 205 settings; outside the band 0; r.m.s. 0.23 %; mean signed (measured - predicted) -0.02 %; largest 1.2 %
+  cubic form, same-generation Z_eff: 205 settings; outside the band 0; r.m.s. 1.10 %; mean signed (measured - predicted) -0.50 %; largest 5.2 %
+--- subset: outside that sharp-step domain (184 settings) ---
+  cubic form, extrapolated Z_eff: 184 settings; outside the band 130; r.m.s. 41.32 %; mean signed (measured - predicted) -23.68 %; largest 259.2 %
+  M Psi(u) cut, extrapolated Z_eff: 184 settings; outside the band 136; r.m.s. 41.38 %; mean signed (measured - predicted) -23.96 %; largest 259.2 %
+  slope-resolved extrapolation: 184 settings; outside the band 0; r.m.s. 1.08 %; mean signed (measured - predicted) -0.48 %; largest 4.7 %
+  slope-resolved same-generation: 184 settings; outside the band 0; r.m.s. 0.82 %; mean signed (measured - predicted) +0.24 %; largest 4.0 %
+  cubic form, same-generation Z_eff: 184 settings; outside the band 128; r.m.s. 40.86 %; mean signed (measured - predicted) -23.09 %; largest 258.1 %
+by n - n0: settings | r.m.s. %, mean signed %, outside for cubic form | M Psi(u) cut | slope-resolved extrapolation; then the same below 80 % of the ceiling
+  dn =  1:  44 | 66.51 -42.95 (37) | 66.58 -43.41 (38) |  0.82  +0.15 (0) | ||  38 | 71.55 -49.25 (36) | 71.62 -49.75 (37) |  0.85  +0.10 (0) | ||
+  dn =  2:  45 | 41.55 -25.87 (31) | 41.70 -26.63 (35) |  1.08  -0.44 (0) | ||  36 | 46.43 -31.80 (30) | 46.58 -32.60 (34) |  1.19  -0.58 (0) | ||
+  dn =  3:  45 | 25.09 -15.03 (25) | 25.44 -16.24 (31) |  1.08  -0.60 (0) | ||  31 | 30.19 -21.12 (25) | 30.39 -21.95 (29) |  1.30  -0.85 (0) | ||
+  dn =  4:  45 | 14.65  -8.47 (18) | 15.22  -9.97 (25) |  1.10  -0.72 (0) | ||  25 | 19.42 -13.75 (16) | 19.93 -15.29 (21) |  1.46  -1.20 (0) | ||
+  dn =  5:  45 |  8.06  -4.49 (12) |  9.29  -6.38 (18) |  0.91  -0.62 (0) | ||  21 | 11.72  -8.75 (12) | 12.63 -10.58 (15) |  1.30  -1.12 (0) | ||
+  dn =  6:  45 |  4.52  -2.45 (5) |  6.64  -4.70 (14) |  1.01  -0.69 (0) | ||  16 |  7.07  -5.39 (4) |  8.71  -7.87 (9) |  1.64  -1.53 (0) | ||
+  dn =  7:  45 |  2.47  -1.26 (3) |  5.35  -3.63 (10) |  0.91  -0.60 (0) | ||  14 |  4.29  -3.31 (3) |  8.28  -7.24 (8) |  1.57  -1.47 (0) | ||
+  dn =  8:  30 |  1.70  -0.95 (0) |  5.81  -3.71 (6) |  1.00  -0.67 (0) | ||   7 |  3.18  -2.72 (0) |  5.75  -5.50 (2) |  1.89  -1.82 (0) | ||
+  dn =  9:  30 |  1.01  -0.51 (0) |  4.69  -3.07 (5) |  0.94  -0.59 (0) | ||   6 |  2.11  -1.73 (0) |  7.35  -6.47 (2) |  1.93  -1.84 (0) | ||
+  dn = 10:  15 |  0.83  -0.50 (0) |  5.64  -3.34 (2) |  1.07  -0.70 (0) | ||   2 |  1.88  -1.87 (0) |  5.38  -5.14 (1) |  2.42  -2.39 (0) | ||
+
+================ T0.5: 389 settings of the extrapolation comparison (n >= 15) ================
+--- closed forms with the extrapolated crossing rate ---
+cubic form, crossing rate alone: 389 settings; outside the band 150; r.m.s. 40.38 %; mean signed (measured - predicted) -16.37 %; largest 366.0 % -> not all inside the band or r.m.s. > 4 %
+M Psi(u) cut at the ceiling, crossing rate alone: 389 settings; outside the band 212; r.m.s. 40.71 %; mean signed (measured - predicted) -18.28 %; largest 366.0 % -> not all inside the band or r.m.s. > 4 %
+--- other predictions on the same settings ---
+slope-resolved extrapolation, published exponents: 389 settings; outside the band 0; r.m.s. 1.47 %; mean signed (measured - predicted) -0.96 %; largest 4.2 %
+slope-resolved, same-generation statistics: 389 settings; outside the band 0; r.m.s. 0.57 %; mean signed (measured - predicted) +0.20 %; largest 3.4 %
+cubic form, same-generation Z_eff: 389 settings; outside the band 137; r.m.s. 39.76 %; mean signed (measured - predicted) -15.54 %; largest 363.8 %
+M Psi(u) cut, same-generation Z_eff: 389 settings; outside the band 193; r.m.s. 40.05 %; mean signed (measured - predicted) -17.42 %; largest 363.8 %
+cubic form with theta = 0.205: 389 settings; outside the band 192; r.m.s. 42.18 %; mean signed (measured - predicted) -18.93 %; largest 371.0 %; all inside the band with r.m.s. <= 4 %: no
+cubic form with theta = 0.305: 389 settings; outside the band 124; r.m.s. 38.88 %; mean signed (measured - predicted) -13.74 %; largest 361.1 %; all inside the band with r.m.s. <= 4 %: no
+--- subset: below 80 % of the ceiling (179 settings) ---
+  cubic form, extrapolated Z_eff: 179 settings; outside the band 140; r.m.s. 59.45 %; mean signed (measured - predicted) -33.97 %; largest 366.0 %
+  M Psi(u) cut, extrapolated Z_eff: 179 settings; outside the band 173; r.m.s. 59.74 %; mean signed (measured - predicted) -35.86 %; largest 366.0 %
+  slope-resolved extrapolation: 179 settings; outside the band 0; r.m.s. 2.06 %; mean signed (measured - predicted) -1.64 %; largest 4.2 %
+  slope-resolved same-generation: 179 settings; outside the band 0; r.m.s. 0.78 %; mean signed (measured - predicted) +0.31 %; largest 3.4 %
+  cubic form, same-generation Z_eff: 179 settings; outside the band 127; r.m.s. 58.55 %; mean signed (measured - predicted) -32.50 %; largest 363.8 %
+--- subset: at or above 80 % of the ceiling (210 settings) ---
+  cubic form, extrapolated Z_eff: 210 settings; outside the band 10; r.m.s. 2.76 %; mean signed (measured - predicted) -1.36 %; largest 13.7 %
+  M Psi(u) cut, extrapolated Z_eff: 210 settings; outside the band 39; r.m.s. 5.26 %; mean signed (measured - predicted) -3.30 %; largest 20.5 %
+  slope-resolved extrapolation: 210 settings; outside the band 0; r.m.s. 0.64 %; mean signed (measured - predicted) -0.38 %; largest 2.1 %
+  slope-resolved same-generation: 210 settings; outside the band 0; r.m.s. 0.28 %; mean signed (measured - predicted) +0.10 %; largest 2.5 %
+  cubic form, same-generation Z_eff: 210 settings; outside the band 10; r.m.s. 2.58 %; mean signed (measured - predicted) -1.09 %; largest 13.3 %
+--- subset: Z_eff >= 10 and sharpness ratio <= 0.05 (168 settings) ---
+  cubic form, extrapolated Z_eff: 168 settings; outside the band 0; r.m.s. 1.46 %; mean signed (measured - predicted) -0.86 %; largest 5.9 %
+  M Psi(u) cut, extrapolated Z_eff: 168 settings; outside the band 51; r.m.s. 6.90 %; mean signed (measured - predicted) -4.51 %; largest 20.5 %
+  slope-resolved extrapolation: 168 settings; outside the band 0; r.m.s. 1.31 %; mean signed (measured - predicted) -0.81 %; largest 4.1 %
+  slope-resolved same-generation: 168 settings; outside the band 0; r.m.s. 0.10 %; mean signed (measured - predicted) -0.00 %; largest 0.7 %
+  cubic form, same-generation Z_eff: 168 settings; outside the band 0; r.m.s. 0.73 %; mean signed (measured - predicted) -0.34 %; largest 3.5 %
+--- subset: outside that sharp-step domain (221 settings) ---
+  cubic form, extrapolated Z_eff: 221 settings; outside the band 150; r.m.s. 53.56 %; mean signed (measured - predicted) -28.16 %; largest 366.0 %
+  M Psi(u) cut, extrapolated Z_eff: 221 settings; outside the band 161; r.m.s. 53.68 %; mean signed (measured - predicted) -28.75 %; largest 366.0 %
+  slope-resolved extrapolation: 221 settings; outside the band 0; r.m.s. 1.58 %; mean signed (measured - predicted) -1.07 %; largest 4.2 %
+  slope-resolved same-generation: 221 settings; outside the band 0; r.m.s. 0.75 %; mean signed (measured - predicted) +0.35 %; largest 3.4 %
+  cubic form, same-generation Z_eff: 221 settings; outside the band 137; r.m.s. 52.75 %; mean signed (measured - predicted) -27.10 %; largest 363.8 %
+by n - n0: settings | r.m.s. %, mean signed %, outside for cubic form | M Psi(u) cut | slope-resolved extrapolation; then the same below 80 % of the ceiling
+  dn =  1:  44 | 94.29 -59.93 (37) | 94.39 -60.59 (39) |  0.92  -0.11 (0) | ||  37 | 102.80 -70.49 (35) | 102.90 -71.24 (37) |  0.99  -0.19 (0) | ||
+  dn =  2:  45 | 58.90 -36.01 (35) | 59.10 -37.07 (38) |  1.28  -0.80 (0) | ||  34 | 67.68 -46.45 (33) | 67.90 -47.61 (34) |  1.44  -1.10 (0) | ||
+  dn =  3:  45 | 35.98 -21.23 (27) | 36.33 -22.66 (33) |  1.58  -1.21 (0) | ||  29 | 44.74 -31.52 (25) | 45.03 -32.79 (29) |  1.95  -1.77 (0) | ||
+  dn =  4:  45 | 20.96 -11.99 (23) | 21.58 -13.73 (28) |  1.67  -1.29 (0) | ||  24 | 28.43 -20.48 (21) | 29.14 -22.57 (24) |  2.23  -2.12 (0) | ||
+  dn =  5:  45 | 11.70  -6.54 (13) | 12.98  -8.74 (24) |  1.63  -1.22 (0) | ||  18 | 18.29 -14.27 (12) | 19.10 -16.17 (18) |  2.46  -2.38 (0) | ||
+  dn =  6:  45 |  6.49  -3.55 (9) |  8.36  -5.89 (18) |  1.62  -1.14 (0) | ||  14 | 10.97  -8.78 (8) | 13.21 -12.17 (13) |  2.73  -2.65 (0) | ||
+  dn =  7:  45 |  3.58  -1.89 (4) |  6.83  -4.52 (15) |  1.47  -0.97 (0) | ||   9 |  7.61  -6.61 (4) | 10.41 -10.02 (9) |  2.92  -2.83 (0) | ||
+  dn =  8:  30 |  2.45  -1.42 (2) |  5.83  -4.09 (9) |  1.54  -1.02 (0) | ||   7 |  4.68  -4.13 (2) |  8.39  -8.05 (5) |  2.98  -2.91 (0) | ||
+  dn =  9:  30 |  1.42  -0.79 (0) |  5.37  -3.36 (5) |  1.37  -0.84 (0) | ||   5 |  3.23  -2.92 (0) | 11.05  -9.86 (3) |  2.99  -2.89 (0) | ||
+  dn = 10:  15 |  1.14  -0.69 (0) |  5.77  -3.57 (3) |  1.47  -0.91 (0) | ||   2 |  2.68  -2.68 (0) |  7.66  -7.30 (1) |  3.50  -3.46 (0) | ||
+
+================ both temperatures, below 80 % of the ceiling: 375 settings (196 + 179) ================
+cubic form, crossing rate alone, both temperatures: 375 settings; outside the band 266; r.m.s. 50.24 %; mean signed (measured - predicted) -27.85 %; largest 366.0 % -> not all inside the band or r.m.s. > 4 %
+M Psi(u) cut at the ceiling, crossing rate alone, both temperatures: 375 settings; outside the band 331; r.m.s. 50.51 %; mean signed (measured - predicted) -29.55 %; largest 366.0 % -> not all inside the band or r.m.s. > 4 %
+slope-resolved extrapolation: 375 settings; outside the band 0; r.m.s. 1.72 %; mean signed (measured - predicted) -1.24 %; largest 4.7 %
+slope-resolved, same-generation statistics: 375 settings; outside the band 0; r.m.s. 0.79 %; mean signed (measured - predicted) +0.22 %; largest 4.0 %
+
+all settings inside the band with r.m.s. <= 4 %: cubic form, T0 = 0.3: no | cubic form, T0 = 0.5: no | cubic form, both below 80 % of the ceiling: no | M Psi(u) cut, T0 = 0.3: no | M Psi(u) cut, T0 = 0.5: no | M Psi(u) cut, both below 80 % of the ceiling: no
+cubic form: all settings inside the band with r.m.s. <= 4 % at T0 = 0.3, at T0 = 0.5 and below 80 % of the ceiling: no
+M Psi(u) cut at the ceiling: all settings inside the band with r.m.s. <= 4 % at T0 = 0.3, at T0 = 0.5 and below 80 % of the ceiling: no

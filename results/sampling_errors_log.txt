@@ -1,0 +1,35 @@
+5000 whole-pool bootstrap draws, seed 302; calibrations paired across temperatures
+T0=0.3: 491 settings in 33 window-depth pairs
+full (491): RMS stored F 0.7996%, average replica F 0.7996%; max relative shift F 0.0266%; RMS by calibration [0.7876 0.8235 0.8135 0.8094]%
+median cellwise relative SE: measured 0.1804%, calibration 0.0471%
+  measurement: bootstrap SE of RMS 0.0792 pp; descriptive percentile range [0.7264 1.0287]%
+  calibration: bootstrap SE of RMS 0.0064 pp; descriptive percentile range [0.7901 0.8142]%
+  joint: bootstrap SE of RMS 0.0794 pp; descriptive percentile range [0.7271 1.0303]%
+below ceiling fraction 0.8 (291): RMS stored F 0.9969%, average replica F 0.9969%; max relative shift F 0.0266%; RMS by calibration [0.9817 1.0253 1.0143 1.0124]%
+median cellwise relative SE: measured 0.2974%, calibration 0.0727%
+  measurement: bootstrap SE of RMS 0.1014 pp; descriptive percentile range [0.9049 1.2912]%
+  calibration: bootstrap SE of RMS 0.0078 pp; descriptive percentile range [0.9856 1.0143]%
+  joint: bootstrap SE of RMS 0.1017 pp; descriptive percentile range [0.9056 1.2945]%
+ eps=0.03: signed residual -0.0926 +/- 0.0757 pp, single-pool RMS 0.8589%
+   below 0.8: 94 cells, RMS 0.9352 +/- 0.0748 pp
+ eps=0.1: signed residual +0.4281 +/- 0.2685 pp, single-pool RMS 1.1721%
+   below 0.8: 91 cells, RMS 0.9884 +/- 0.2672 pp
+ eps=0.3: signed residual +0.3230 +/- 0.1848 pp, single-pool RMS 1.0678%
+   below 0.8: 106 cells, RMS 1.0554 +/- 0.1037 pp
+T0=0.5: 507 settings in 34 window-depth pairs
+full (507): RMS stored F 0.8718%, average replica F 0.8719%; max relative shift F 0.0227%; RMS by calibration [0.8352 0.8983 0.8644 0.9239]%
+median cellwise relative SE: measured 0.1263%, calibration 0.0488%
+  measurement: bootstrap SE of RMS 0.0474 pp; descriptive percentile range [0.8222 1.0062]%
+  calibration: bootstrap SE of RMS 0.0168 pp; descriptive percentile range [0.8469 0.9071]%
+  joint: bootstrap SE of RMS 0.0501 pp; descriptive percentile range [0.821  1.0166]%
+below ceiling fraction 0.8 (289): RMS stored F 1.0949%, average replica F 1.0950%; max relative shift F 0.0227%; RMS by calibration [1.0471 1.1287 1.0876 1.1623]%
+median cellwise relative SE: measured 0.2528%, calibration 0.0845%
+  measurement: bootstrap SE of RMS 0.0630 pp; descriptive percentile range [1.0311 1.2749]%
+  calibration: bootstrap SE of RMS 0.0217 pp; descriptive percentile range [1.0623 1.1401]%
+  joint: bootstrap SE of RMS 0.0664 pp; descriptive percentile range [1.0292 1.2886]%
+ eps=0.03: signed residual +0.3471 +/- 0.1789 pp, single-pool RMS 1.0837%
+   below 0.8: 102 cells, RMS 1.0740 +/- 0.1311 pp
+ eps=0.1: signed residual +0.1745 +/- 0.1741 pp, single-pool RMS 1.0453%
+   below 0.8: 100 cells, RMS 0.9979 +/- 0.0901 pp
+ eps=0.3: signed residual +0.4624 +/- 0.0896 pp, single-pool RMS 1.0309%
+   below 0.8: 87 cells, RMS 1.2190 +/- 0.0969 pp

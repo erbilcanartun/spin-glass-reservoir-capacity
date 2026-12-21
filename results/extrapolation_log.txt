@@ -1,0 +1,71 @@
+344 spectra done [46 s]
+
+================ T0 = 0.3: 389 settings of the main comparison with n >= 15 ================
+effective exponents of n = 10-14 (theta, d_s/2) by window: [(0.2539, 0.9821), (0.2539, 0.9817), (0.2535, 0.9815)]
+--- extrapolation from n0 = 14 ---
+published exponents, T0 = 0.3 (theta = 0.25519, d_s/2 = 1): 389 settings; outside the band 0; r.m.s. 0.99 %; mean signed (measured - predicted) -0.53 %; largest 4.7 % -> all inside the band, r.m.s. <= 4 %; bootstrap s.e. of the r.m.s. 0.05 points; largest distance with all inside and r.m.s. <= 4 %: 10
+effective exponents of n = 10-14, T0 = 0.3 (fitted to the calibration at n = 10-14): 389 settings; outside the band 0; r.m.s. 0.88 %; mean signed (measured - predicted) +0.54 %; largest 3.5 % -> all inside the band, r.m.s. <= 4 %; bootstrap s.e. of the r.m.s. 0.07 points; largest distance with all inside and r.m.s. <= 4 %: 10
+--- other predictions on the same settings ---
+same-generation statistics: 389 settings; outside the band 0; r.m.s. 0.59 %; mean signed (measured - predicted) +0.10 %; largest 4.0 %; bootstrap s.e. 0.06 points
+published exponents with theta=0.205: 389 settings; outside the band 71; r.m.s. 4.47 %; mean signed (measured - predicted) -3.11 %; largest 15.6 %; all inside the band with r.m.s. <= 4 %: no
+published exponents with theta=0.305: 389 settings; outside the band 22; r.m.s. 2.85 %; mean signed (measured - predicted) +2.12 %; largest 9.2 %; all inside the band with r.m.s. <= 4 %: no
+statistics of n = 14 without scaling: 389 settings; outside the band 381; r.m.s. 61.36 %; mean signed (measured - predicted) +56.48 %; largest 94.3 %; all inside the band with r.m.s. <= 4 %: no
+baseline L: line through log2 C, n = 11..14: 389 settings; outside the band 266; r.m.s. 35.49 %; mean signed (measured - predicted) -23.11 %; largest 169.9 %; all inside the band with r.m.s. <= 4 %: no
+baseline Q: parabola through log2 C, n = 10..14: 389 settings; outside the band 197; r.m.s. 20.41 %; mean signed (measured - predicted) -0.54 %; largest 94.7 %; all inside the band with r.m.s. <= 4 %: no
+published exponents from n0=16 (n > 16): 300 settings; outside the band 0; r.m.s. 0.73 %; mean signed (measured - predicted) -0.37 %; largest 3.6 %; all inside the band with r.m.s. <= 4 %: yes
+published exponents from n0=18 (n > 18): 210 settings; outside the band 0; r.m.s. 0.37 %; mean signed (measured - predicted) -0.16 %; largest 1.4 %; all inside the band with r.m.s. <= 4 %: yes
+published exponents from n0=20 (n > 20): 120 settings; outside the band 0; r.m.s. 0.29 %; mean signed (measured - predicted) -0.14 %; largest 1.1 %; all inside the band with r.m.s. <= 4 %: yes
+by dn = n - 14: settings; r.m.s. % and mean signed % for published exponents | effective exponents of n = 10-14 | same-generation statistics
+  dn =  1:  44 |  0.82  +0.15 (0 out) |  1.10  +0.73 (0 out) |  1.00  +0.55 (0 out) |
+  dn =  2:  45 |  1.08  -0.44 (0 out) |  1.08  +0.54 (0 out) |  0.96  +0.14 (0 out) |
+  dn =  3:  45 |  1.08  -0.60 (0 out) |  1.02  +0.60 (0 out) |  0.73  +0.15 (0 out) |
+  dn =  4:  45 |  1.10  -0.72 (0 out) |  0.87  +0.57 (0 out) |  0.52  +0.07 (0 out) |
+  dn =  5:  45 |  0.91  -0.62 (0 out) |  0.91  +0.65 (0 out) |  0.37  +0.12 (0 out) |
+  dn =  6:  45 |  1.01  -0.69 (0 out) |  0.72  +0.48 (0 out) |  0.29  -0.04 (0 out) |
+  dn =  7:  45 |  0.91  -0.60 (0 out) |  0.69  +0.44 (0 out) |  0.20  -0.04 (0 out) |
+  dn =  8:  30 |  1.00  -0.67 (0 out) |  0.73  +0.49 (0 out) |  0.16  +0.00 (0 out) |
+  dn =  9:  30 |  0.94  -0.59 (0 out) |  0.60  +0.38 (0 out) |  0.12  -0.04 (0 out) |
+  dn = 10:  15 |  1.07  -0.70 (0 out) |  0.60  +0.38 (0 out) |  0.14  -0.09 (0 out) |
+by window (eps): r.m.s. % for published exponents | effective exponents of n = 10-14 | same-generation statistics
+  eps = 0.03: 149 |  1.42 |  1.00 |  0.75 |
+  eps = 0.1: 135 |  0.65 |  0.97 |  0.57 |
+  eps = 0.3: 105 |  0.49 |  0.49 |  0.26 |
+settings outside the band, published exponents: 0
+settings outside the band, effective exponents of n = 10-14: 0
+
+================ T0 = 0.5: 389 settings of the main comparison with n >= 15 ================
+effective exponents of n = 10-14 (theta, d_s/2) by window: [(0.2512, 0.9632), (0.251, 0.9626), (0.25, 0.9594)]
+--- extrapolation from n0 = 14 ---
+published exponents, T0 = 0.5 (theta = 0.25519, d_s/2 = 1): 389 settings; outside the band 0; r.m.s. 1.47 %; mean signed (measured - predicted) -0.96 %; largest 4.2 % -> all inside the band, r.m.s. <= 4 %; bootstrap s.e. of the r.m.s. 0.06 points; largest distance with all inside and r.m.s. <= 4 %: 10
+effective exponents of n = 10-14, T0 = 0.5 (fitted to the calibration at n = 10-14): 389 settings; outside the band 0; r.m.s. 1.58 %; mean signed (measured - predicted) +1.12 %; largest 4.1 % -> all inside the band, r.m.s. <= 4 %; bootstrap s.e. of the r.m.s. 0.08 points; largest distance with all inside and r.m.s. <= 4 %: 10
+--- other predictions on the same settings ---
+same-generation statistics: 389 settings; outside the band 0; r.m.s. 0.57 %; mean signed (measured - predicted) +0.20 %; largest 3.4 %; bootstrap s.e. 0.05 points
+published exponents with theta=0.205: 389 settings; outside the band 76; r.m.s. 4.63 %; mean signed (measured - predicted) -3.18 %; largest 15.9 %; all inside the band with r.m.s. <= 4 %: no
+published exponents with theta=0.305: 389 settings; outside the band 7; r.m.s. 1.95 %; mean signed (measured - predicted) +1.36 %; largest 7.2 %; all inside the band with r.m.s. <= 4 %: no
+statistics of n = 14 without scaling: 389 settings; outside the band 381; r.m.s. 62.24 %; mean signed (measured - predicted) +57.12 %; largest 95.1 %; all inside the band with r.m.s. <= 4 %: no
+baseline L: line through log2 C, n = 11..14: 389 settings; outside the band 254; r.m.s. 32.38 %; mean signed (measured - predicted) -20.72 %; largest 147.8 %; all inside the band with r.m.s. <= 4 %: no
+baseline Q: parabola through log2 C, n = 10..14: 389 settings; outside the band 231; r.m.s. 24.27 %; mean signed (measured - predicted) -8.42 %; largest 98.3 %; all inside the band with r.m.s. <= 4 %: no
+published exponents from n0=16 (n > 16): 300 settings; outside the band 0; r.m.s. 0.85 %; mean signed (measured - predicted) -0.52 %; largest 2.7 %; all inside the band with r.m.s. <= 4 %: yes
+published exponents from n0=18 (n > 18): 210 settings; outside the band 0; r.m.s. 0.49 %; mean signed (measured - predicted) -0.27 %; largest 1.9 %; all inside the band with r.m.s. <= 4 %: yes
+published exponents from n0=20 (n > 20): 120 settings; outside the band 0; r.m.s. 0.24 %; mean signed (measured - predicted) -0.12 %; largest 1.0 %; all inside the band with r.m.s. <= 4 %: yes
+by dn = n - 14: settings; r.m.s. % and mean signed % for published exponents | effective exponents of n = 10-14 | same-generation statistics
+  dn =  1:  44 |  0.92  -0.11 (0 out) |  1.49  +1.12 (0 out) |  1.13  +0.69 (0 out) |
+  dn =  2:  45 |  1.28  -0.80 (0 out) |  1.62  +1.25 (0 out) |  0.94  +0.43 (0 out) |
+  dn =  3:  45 |  1.58  -1.21 (0 out) |  1.62  +1.27 (0 out) |  0.59  +0.22 (0 out) |
+  dn =  4:  45 |  1.67  -1.29 (0 out) |  1.71  +1.31 (0 out) |  0.44  +0.16 (0 out) |
+  dn =  5:  45 |  1.63  -1.22 (0 out) |  1.74  +1.26 (0 out) |  0.28  +0.09 (0 out) |
+  dn =  6:  45 |  1.62  -1.14 (0 out) |  1.59  +1.08 (0 out) |  0.19  +0.06 (0 out) |
+  dn =  7:  45 |  1.47  -0.97 (0 out) |  1.46  +0.92 (0 out) |  0.10  +0.03 (0 out) |
+  dn =  8:  30 |  1.54  -1.02 (0 out) |  1.57  +1.02 (0 out) |  0.13  +0.08 (0 out) |
+  dn =  9:  30 |  1.37  -0.84 (0 out) |  1.34  +0.80 (0 out) |  0.04  +0.00 (0 out) |
+  dn = 10:  15 |  1.47  -0.91 (0 out) |  1.46  +0.91 (0 out) |  0.03  -0.01 (0 out) |
+by window (eps): r.m.s. % for published exponents | effective exponents of n = 10-14 | same-generation statistics
+  eps = 0.03: 149 |  1.86 |  2.15 |  0.82 |
+  eps = 0.1: 135 |  1.37 |  1.19 |  0.35 |
+  eps = 0.3: 105 |  0.87 |  0.92 |  0.31 |
+settings outside the band, published exponents: 0
+settings outside the band, effective exponents of n = 10-14: 0
+
+all settings inside the band with r.m.s. <= 4 %: effective exponents of n = 10-14, T0 = 0.3: yes | effective exponents of n = 10-14, T0 = 0.5: yes | published exponents, T0 = 0.3: yes | published exponents, T0 = 0.5: yes
+published exponents, both temperatures: yes | effective exponents of n = 10-14, both temperatures: yes
+total time 47 s

@@ -1,0 +1,18 @@
+
+T0.3, 491 settings in the domain of the main comparison
+ratio cutoff 0.1: 0 points, 0 adjacent pairs, longest run 0 intervals, gamma none
+ratio cutoff 0.2: 18 points, 9 adjacent pairs, longest run 3 intervals, gamma 0.494..0.566
+ratio cutoff 0.3: 47 points, 33 adjacent pairs, longest run 6 intervals, gamma 0.425..0.608
+eps=.1 M=1024 s=.8: n, max(k/A), max(nu/k), C/M, gamma(n,n+1)
+14 0.501 0.020 0.045 0.662
+15 0.327 0.026 0.062 0.614
+16 0.212 0.034 0.085 0.571
+17 0.138 0.044 0.114 0.530
+18 0.089 0.057 0.150 0.497
+19 0.058 0.073 0.193 0.453
+n=14 uniform-rate example: Z=2.6150 u=0.06384 (0.66/Kbar)^2=0.000335 divided by s^4=0.2095 k/A=1.811
+
+T0.5, 507 settings in the domain of the main comparison
+ratio cutoff 0.1: 0 points, 0 adjacent pairs, longest run 0 intervals, gamma none
+ratio cutoff 0.2: 5 points, 1 adjacent pairs, longest run 1 intervals, gamma 0.552..0.552
+ratio cutoff 0.3: 23 points, 14 adjacent pairs, longest run 4 intervals, gamma 0.455..0.585

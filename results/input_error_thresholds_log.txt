@@ -1,0 +1,45 @@
+
+Window 0.1: coupling n=1..24, capacity n=7..23
+r = [0.003 0.01  0.03  0.1  ]      — = no hit in range; ≤ = present at first generation
+block c_K <= 0.5: 24 22 19 17
+M=  64 s=0.05  measured   —   —   —  11  predicted   —   —   —  11
+M=  64 s=0.10  measured   —   —   —  12  predicted   —   —   —  11
+M=  64 s=0.20  measured   —   —   —  13  predicted   —   —   —  13
+M=  64 s=0.40  measured   —   —   —   —  predicted   —   —   —   —
+M=  64 s=0.80  measured   —   —   —   —  predicted   —   —   —   —
+M= 256 s=0.05  measured   —  15  12   9  predicted   —  15  12   9
+M= 256 s=0.10  measured   —   —  13  10  predicted   —   —  13  10
+M= 256 s=0.20  measured   —   —  14  11  predicted   —   —  14  11
+M= 256 s=0.40  measured   —   —   —  12  predicted   —   —   —  12
+M= 256 s=0.80  measured   —   —   —   —  predicted   —   —   —  15
+M=1024 s=0.05  measured  16  13  11   9  predicted  17  13  11   9
+M=1024 s=0.10  measured   —  14  11   9  predicted   —  14  11   9
+M=1024 s=0.20  measured   —  16  12  10  predicted   —  16  12  10
+M=1024 s=0.40  measured   —  18  14  10  predicted   —  18  14  10
+M=1024 s=0.80  measured   —   —  17  12  predicted   —   —  16  12
+
+Window 0.3: coupling n=1..24, capacity n=7..21
+r = [0.003 0.01  0.03  0.1  ]      — = no hit in range; ≤ = present at first generation
+block c_K <= 0.5: 22 19 17 15
+M=  64 s=0.05  measured   —   —   —   9  predicted   —   —   —   9
+M=  64 s=0.10  measured   —   —   —  10  predicted   —   —   —   9
+M=  64 s=0.20  measured   —   —   —  11  predicted   —   —   —  11
+M=  64 s=0.40  measured   —   —   —   —  predicted   —   —   —   —
+M=  64 s=0.80  measured   —   —   —   —  predicted   —   —   —   —
+M= 256 s=0.05  measured   —  13  10  ≤7  predicted   —  13  10  ≤7
+M= 256 s=0.10  measured   —   —  11   8  predicted   —   —  11   8
+M= 256 s=0.20  measured   —   —  12   9  predicted   —   —  12   9
+M= 256 s=0.40  measured   —   —   —  10  predicted   —   —  15  10
+M= 256 s=0.80  measured   —   —   —   —  predicted   —   —   —  12
+M=1024 s=0.05  measured  15  11   9  ≤7  predicted  15  11   9  ≤7
+M=1024 s=0.10  measured   —  12  10  ≤7  predicted   —  12  10  ≤7
+M=1024 s=0.20  measured   —  14  11   8  predicted   —  14  11   8
+M=1024 s=0.40  measured   —  16  12   9  predicted   —  16  12   9
+M=1024 s=0.80  measured   —   —  15  10  predicted   —   —  14  10
+
+Common-error means at 0.95 of each channel ceiling: {'both observed': 52, 'both missing': 65, 'one missing': 3}
+Absolute difference of first sampled generations where both hit: {0: 47, 1: 5}
+
+Example: T0=.3, eps=0.1, r=0.01, M=1024, s=0.05
+n=13: C=54.4623 (pool SE 0.0193), ceiling=56.1097, C/ceiling=0.97064, c_K=0.9997053, flip fraction range 0.007781..0.008050
+n=14: C=55.5227 (pool SE 0.0102), ceiling=56.1097, C/ceiling=0.98954, c_K=0.9991890, flip fraction range 0.012818..0.013309

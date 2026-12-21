@@ -1,0 +1,44 @@
+
+=== T0.3: settings below 80 % of the ceiling: 196 of 389 ===
+  published exponents                 : 196 settings; outside the band 0; r.m.s. 1.35 %; mean signed -0.87 %
+  effective exponents of n = 10-14    : 196 settings; outside the band 0; r.m.s. 1.18 %; mean signed +0.83 %
+  published exponents, theta=0.205    : 196 settings; outside the band 68; r.m.s. 6.03 %; mean signed -4.96 %
+  published exponents, theta=0.305    : 196 settings; outside the band 22; r.m.s. 3.75 %; mean signed +3.17 %
+  n = 14 without scaling              : 196 settings; outside the band 196; r.m.s. 63.99 %; mean signed +60.29 %
+  same-generation statistics          : 196 settings; outside the band 0; r.m.s. 0.80 %; mean signed +0.13 %
+  baseline L                          : 196 settings; outside the band 189; r.m.s. 49.12 %; mean signed -39.40 %
+  baseline Q                          : 196 settings; outside the band 98; r.m.s. 17.03 %; mean signed -6.37 %
+  by dn (below 80 % of the ceiling): settings | published exponents r.m.s., mean | effective exponents of n = 10-14 r.m.s., mean | same-generation r.m.s. | share of all settings at this dn
+    dn =  1:  38 |  0.85  +0.10 |  1.14  +0.75 |  1.04 | 38/44
+    dn =  2:  36 |  1.19  -0.58 |  1.18  +0.58 |  1.05 | 36/45
+    dn =  3:  31 |  1.30  -0.85 |  1.20  +0.75 |  0.86 | 31/45
+    dn =  4:  25 |  1.46  -1.20 |  1.10  +0.76 |  0.66 | 25/45
+    dn =  5:  21 |  1.30  -1.12 |  1.28  +1.10 |  0.51 | 21/45
+    dn =  6:  16 |  1.64  -1.53 |  1.11  +0.95 |  0.47 | 16/45
+    dn =  7:  14 |  1.57  -1.47 |  1.18  +1.05 |  0.35 | 14/45
+    dn =  8:   7 |  1.89  -1.82 |  1.36  +1.30 |  0.29 | 7/30
+    dn =  9:   6 |  1.93  -1.84 |  1.23  +1.19 |  0.26 | 6/30
+    dn = 10:   2 |  2.42  -2.39 |  1.39  +1.39 |  0.31 | 2/15
+  d ln C / d ln Z (from theta = 0.205 against 0.305): median 0.186 on all settings, 0.324 below 80 % of the ceiling, 0.040 above
+
+=== T0.5: settings below 80 % of the ceiling: 179 of 389 ===
+  published exponents                 : 179 settings; outside the band 0; r.m.s. 2.06 %; mean signed -1.64 %
+  effective exponents of n = 10-14    : 179 settings; outside the band 0; r.m.s. 2.19 %; mean signed +1.87 %
+  published exponents, theta=0.205    : 179 settings; outside the band 75; r.m.s. 6.49 %; mean signed -5.40 %
+  published exponents, theta=0.305    : 179 settings; outside the band 7; r.m.s. 2.65 %; mean signed +2.10 %
+  n = 14 without scaling              : 179 settings; outside the band 179; r.m.s. 65.15 %; mean signed +61.45 %
+  same-generation statistics          : 179 settings; outside the band 0; r.m.s. 0.78 %; mean signed +0.31 %
+  baseline L                          : 179 settings; outside the band 171; r.m.s. 46.60 %; mean signed -37.39 %
+  baseline Q                          : 179 settings; outside the band 122; r.m.s. 27.53 %; mean signed -19.02 %
+  by dn (below 80 % of the ceiling): settings | published exponents r.m.s., mean | effective exponents of n = 10-14 r.m.s., mean | same-generation r.m.s. | share of all settings at this dn
+    dn =  1:  37 |  0.99  -0.19 |  1.59  +1.20 |  1.20 | 37/44
+    dn =  2:  34 |  1.44  -1.10 |  1.75  +1.42 |  0.96 | 34/45
+    dn =  3:  29 |  1.95  -1.77 |  1.94  +1.68 |  0.68 | 29/45
+    dn =  4:  24 |  2.23  -2.12 |  2.22  +1.98 |  0.54 | 24/45
+    dn =  5:  18 |  2.46  -2.38 |  2.62  +2.42 |  0.41 | 18/45
+    dn =  6:  14 |  2.73  -2.65 |  2.64  +2.45 |  0.29 | 14/45
+    dn =  7:   9 |  2.92  -2.83 |  2.99  +2.88 |  0.20 | 9/45
+    dn =  8:   7 |  2.98  -2.91 |  3.02  +2.90 |  0.25 | 7/30
+    dn =  9:   5 |  2.99  -2.89 |  2.99  +2.86 |  0.08 | 5/30
+    dn = 10:   2 |  3.50  -3.46 |  3.45  +3.45 |  0.06 | 2/15
+  d ln C / d ln Z (from theta = 0.205 against 0.305): median 0.151 on all settings, 0.299 below 80 % of the ceiling, 0.033 above

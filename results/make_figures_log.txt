@@ -1,0 +1,13 @@
+Fig. 1(b): T = 0.5, K' = -3.205
+Fig. 1(e): sign changes per block: {18: 20.009, 14: 2.638, 10: 0.346, 6: 0.049}
+Fig. 1(e): sign changes per block: {18: 20.009, 14: 2.638, 10: 0.346, 6: 0.049}
+fig1.pdf written: 7.00 in x 4.90 in
+Fig. 2(d): 596 ratios; maximum |ratio - 1| = 0.032295
+fig2.pdf written: 7.00 in x 3.95 in
+Fig. 3(b) T0.3: 491 settings, r.m.s. 0.800 %, largest 4.04 %
+Fig. 3(b) T0.5: 507 settings, r.m.s. 0.872 %, largest 4.71 %
+fig3.pdf written: 7.00 in x 2.30 in
+fig4.pdf written: 7.00 in x 2.25 in
+fig5.pdf written: 7.00 in x 2.45 in
+Fig. 6(e): points drawn 1991
+fig6.pdf written: 7.00 in x 4.50 in

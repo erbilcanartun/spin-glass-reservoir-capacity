@@ -1,0 +1,8 @@
+Zero input error, s=0.2
+  Unit-variance linear: 0.96153846
+  Unit-variance orthogonal families: 984.61538462
+  Ordinary Legendre prefix: 54.27064001
+Shared input error r=0.01, s=0.05
+  Channel ceiling: 56.10971903
+  Unit-variance cosine: 55.77956859 (0.99411598 of ceiling)
+  Continuous Gaussian evaluation of cosine sum: 55.77950958

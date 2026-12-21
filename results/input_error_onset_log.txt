@@ -1,0 +1,19 @@
+T=.3 eps=.1 r=.01 M=1024 s=.05, Z at k*r=1: 0.024414062500000003 Z at nu*r=1 for uniform rate: 200.0
+meas first 95%: 13
+pred first 95%: 13
+first coupling correlation <= 0.5: 22
+n   Z   ideal k*r   Z*r/2   measured C/Cmax   predicted C/Cmax   c_K
+7 0.0786478 1.79483 0.000393239 0.100528 0.0931534 0.999999
+12 0.949532 6.23641 0.00474766 0.891947 0.883933 0.999893
+13 1.57338 8.02781 0.00786692 0.97064 0.968023 0.999705
+21 93.8129 61.9885 0.469064 0.986524 0.987639 0.537918
+22 157.141 80.2278 0.785706 0.968917 0.971382 0.251946
+23 262.987 103.788 1.31493 0.924427 0.929099 0.0528682
+common 1000 panel (e) RMS vs measured (%): 1.307287854045955
+independent 991 panel (e) RMS vs measured (%): 1.7135164853457034
+M 64 paired descending half-maxima, panel (f): [0.01 0.03 0.1 ] all common-error settings (r<=.03): 21 of 30
+panel (f) measured only: []
+M 256 paired descending half-maxima, panel (f): [] all common-error settings (r<=.03): 3 of 30
+panel (f) measured only: [0.1]
+M 1024 paired descending half-maxima, panel (f): [] all common-error settings (r<=.03): 0 of 30
+panel (f) measured only: []
