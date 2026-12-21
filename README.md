@@ -1,7 +1,7 @@
 # Capacity of a static spin-glass reservoir from temperature chaos
 
-Code and data for the paper *Capacity of a static spin-glass reservoir from temperature chaos: an
-exact renormalization-group study on hierarchical lattices*.
+Code and data for the paper *Capacity of a static spin-glass reservoir from temperature chaos:
+exact renormalization group on hierarchical lattices*.
 
 The Ising spin glass on a hierarchical lattice is renormalized exactly, block by block. The
 coupling of a block of length L, as a function of temperature, changes sign at a rate set by
